@@ -1,0 +1,45 @@
+==========================================
+      Authentication Log Analyzer 
+==========================================
+
+Log file: samples/auth.log
+
+Total events: 20
+Successful logins: 6
+Failed logins: 14
+
+ - - - Failed attempts by source IP - - - 
+
+      6 203.0.113.50
+      5 198.51.100.25
+      2 192.0.2.80
+      1 192.168.1.20
+
+ - - - Failed attempts by usernames - - - 
+
+      4 root
+      4 admin
+      1 eve
+      1 dev
+      1 david
+      1 charlie
+      1 bob
+      1 alice
+
+ - - - Suspicious IP addresses - - - 
+
+Detection threshold: 5 failed attempts
+
+      6 203.0.113.50
+      5 198.51.100.25
+
+--- Successful logins from suspicious IPs ---
+
+IP: 203.0.113.50
+Successful logins: 1
+WARNING: Successful password login detected from suspicious IP.
+
+IP: 198.51.100.25
+Successful logins: 0
+No successful authentication detected from suspicious IP.
+
